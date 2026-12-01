@@ -3,6 +3,8 @@ using UnityEngine;
 public class PegarPedras : MonoBehaviour
 {
     public bool CarregandoPedra = false;
+    public GameObject Com;
+    public GameObject Sem;
 
     public void OnTriggerEnter2D(Collider2D other)
     {
@@ -16,10 +18,17 @@ public class PegarPedras : MonoBehaviour
 
     void Update()
     {
-        if(!CarregandoPedra) return;
+        if (!CarregandoPedra)
+        {
+            Com.SetActive(false);
+            Sem.SetActive(true);
+            return;
+        }
         if(CarregandoPedra)
         {
             Debug.Log("Carregando pedra");
+            Com.SetActive(true);
+            Sem.SetActive(false);
         }
     }
 
