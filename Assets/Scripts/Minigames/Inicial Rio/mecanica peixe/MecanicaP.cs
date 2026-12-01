@@ -50,12 +50,13 @@ public class MecanicaP : MonoBehaviour
 
         destino = local;
         Movendo = true;
-
+        /*
         if (Vector3.Distance(transform.position, destino.position) < 0.01f)
         {
             StartCoroutine(esperar());
             destino = origem;
         }
+        */
     }
 
     private void Mover()

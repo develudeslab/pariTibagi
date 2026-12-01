@@ -2062,7 +2062,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: -0.16288647, y: -0.018098444}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -2072,7 +2072,7 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 1, y: 1}
+  m_Size: {x: 0.67422706, y: 0.34845406}
   m_EdgeRadius: 0
 --- !u!1 &277343654
 GameObject:
@@ -2514,6 +2514,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TrocarCena
   NomeCena: TelaInical
   efeito: {fileID: 654355561}
+  Fade: {fileID: 728459444}
 --- !u!1 &673038542
 GameObject:
   m_ObjectHideFlags: 0
@@ -2655,7 +2656,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &728459443
 RectTransform:
   m_ObjectHideFlags: 0
