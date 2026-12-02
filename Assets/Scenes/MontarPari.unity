@@ -4094,10 +4094,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 1107051599433157091, guid: 486f07f07ac48d545bf93350d9c70b4a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7224137185593864812, guid: 13b7219f1075a0541acbe8cf6b09f29e, type: 3}
     - target: {fileID: 6976010670497436744, guid: 486f07f07ac48d545bf93350d9c70b4a, type: 3}
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 7157028038492731551, guid: 486f07f07ac48d545bf93350d9c70b4a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1359922208960054588, guid: 13b7219f1075a0541acbe8cf6b09f29e, type: 3}
     - target: {fileID: 7357778729358716994, guid: 486f07f07ac48d545bf93350d9c70b4a, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -4110,6 +4118,10 @@ PrefabInstance:
       propertyPath: m_IsActive
       value: 1
       objectReference: {fileID: 0}
+    - target: {fileID: 8295541151845358456, guid: 486f07f07ac48d545bf93350d9c70b4a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: -7224137185593864812, guid: 13b7219f1075a0541acbe8cf6b09f29e, type: 3}
     - target: {fileID: 8600163007868510769, guid: 486f07f07ac48d545bf93350d9c70b4a, type: 3}
       propertyPath: m_IsActive
       value: 1
@@ -4118,6 +4130,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Pedras
       objectReference: {fileID: 0}
+    - target: {fileID: 8876648396040377685, guid: 486f07f07ac48d545bf93350d9c70b4a, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 1359922208960054588, guid: 13b7219f1075a0541acbe8cf6b09f29e, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

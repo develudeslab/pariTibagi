@@ -1,16 +1,19 @@
 fileFormatVersion: 2
-guid: e62b2e80fec23cc4ea4a6d21f9bf4f66
+guid: 41acd4af7f64fa04cac080022cf557cc
 TextureImporter:
   internalIDToNameTable:
   - first:
-      213: 5232694289994720766
-    second: BKameCostas cortando_0
+      213: -7835739064607800759
+    second: BkairuLado cortando_0
   - first:
-      213: -211063772713056009
-    second: BKameCostas cortando_1
+      213: -3950576169444688869
+    second: BkairuLado cortando_1
   - first:
-      213: 5655431192283285257
-    second: BKameCostas cortando_2
+      213: -6927749883074445466
+    second: BkairuLado cortando_2
+  - first:
+      213: 968463666679266489
+    second: BkairuLado cortando_3
   externalObjects: {}
   serializedVersion: 13
   mipmaps:
@@ -132,67 +135,89 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: BKameCostas cortando_0
+      name: BkairuLado cortando 1_0
       rect:
         serializedVersion: 2
-        x: 7
-        y: 1
-        width: 26
-        height: 29
+        x: 0
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: ef5a9559bb34e9840800000000000000
-      internalID: 5232694289994720766
+      spriteID: e0cdc389b06b46143a0e6d19db40d9f3
+      internalID: -1275874097
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BKameCostas cortando_1
+      name: BkairuLado cortando 1_1
       rect:
         serializedVersion: 2
-        x: 39
-        y: 1
-        width: 22
-        height: 31
+        x: 37
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 7f80c72fd96221df0800000000000000
-      internalID: -211063772713056009
+      spriteID: 0f85bb0a2ee3ae142a3f16caa2bf6ac1
+      internalID: 872317762
       vertices: []
       indices: 
       edges: []
       weights: []
     - serializedVersion: 2
-      name: BKameCostas cortando_2
+      name: BkairuLado cortando 1_2
       rect:
         serializedVersion: 2
-        x: 64
-        y: 1
-        width: 26
-        height: 29
+        x: 74
+        y: 0
+        width: 32
+        height: 32
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 90785b3a4b02c7e40800000000000000
-      internalID: 5655431192283285257
+      spriteID: 007d87d6dcd14e14995007cb2ce49234
+      internalID: -1992778382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BkairuLado cortando 1_3
+      rect:
+        serializedVersion: 2
+        x: 111
+        y: 0
+        width: 32
+        height: 32
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 444923715c3f27d4ca2a29a82f7a0561
+      internalID: -1449291281
       vertices: []
       indices: 
       edges: []
@@ -201,7 +226,7 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: 21f708ed109905c42bf2f741bfebef7a
     internalID: 0
     vertices: []
     indices: 
@@ -209,11 +234,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":32.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":5.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
-      BKameCostas cortando_0: 5232694289994720766
-      BKameCostas cortando_1: -211063772713056009
-      BKameCostas cortando_2: 5655431192283285257
+      BkairuLado cortando 1_0: -1275874097
+      BkairuLado cortando 1_1: 872317762
+      BkairuLado cortando 1_2: -1992778382
+      BkairuLado cortando 1_3: -1449291281
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

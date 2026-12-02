@@ -144,12 +144,12 @@ TextureImporter:
       name: GKameFrente cortando_0
       rect:
         serializedVersion: 2
-        x: 5
-        y: 9
-        width: 23
-        height: 27
+        x: 0
+        y: 0
+        width: 32
+        height: 37
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -166,12 +166,12 @@ TextureImporter:
       name: GKameFrente cortando_1
       rect:
         serializedVersion: 2
-        x: 37
-        y: 7
-        width: 24
-        height: 29
+        x: 32
+        y: 0
+        width: 32
+        height: 37
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -188,12 +188,12 @@ TextureImporter:
       name: GKameFrente cortando_2
       rect:
         serializedVersion: 2
-        x: 69
-        y: 1
-        width: 23
-        height: 35
+        x: 64
+        y: 0
+        width: 32
+        height: 37
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -210,12 +210,12 @@ TextureImporter:
       name: GKameFrente cortando_3
       rect:
         serializedVersion: 2
-        x: 85
-        y: 6
-        width: 8
-        height: 6
+        x: 96
+        y: 0
+        width: 32
+        height: 37
       alignment: 0
-      pivot: {x: 0, y: 0}
+      pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -228,55 +228,11 @@ TextureImporter:
       indices: 
       edges: []
       weights: []
-    - serializedVersion: 2
-      name: GKameFrente cortando_4
-      rect:
-        serializedVersion: 2
-        x: 100
-        y: 6
-        width: 24
-        height: 30
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: dd8d3167f1430d330800000000000000
-      internalID: 3733541400819783901
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
-    - serializedVersion: 2
-      name: GKameFrente cortando_5
-      rect:
-        serializedVersion: 2
-        x: 103
-        y: 2
-        width: 9
-        height: 7
-      alignment: 0
-      pivot: {x: 0, y: 0}
-      border: {x: 0, y: 0, z: 0, w: 0}
-      customData: 
-      outline: []
-      physicsShape: []
-      tessellationDetail: -1
-      bones: []
-      spriteID: 16b2ce84647c49c00800000000000000
-      internalID: 906568529693387617
-      vertices: []
-      indices: 
-      edges: []
-      weights: []
     outline: []
     customData: 
     physicsShape: []
     bones: []
-    spriteID: 
+    spriteID: c13dd80074b75c64a967944efdf6e332
     internalID: 0
     vertices: []
     indices: 
@@ -284,14 +240,14 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
-      entries: []
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":32.0,"y":37.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
     nameFileIdTable:
       GKameFrente cortando_0: -8891581834600299069
       GKameFrente cortando_1: 5176256414267942851
       GKameFrente cortando_2: -699997186485684848
       GKameFrente cortando_3: -9039702109516804179
-      GKameFrente cortando_4: 3733541400819783901
-      GKameFrente cortando_5: 906568529693387617
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 
