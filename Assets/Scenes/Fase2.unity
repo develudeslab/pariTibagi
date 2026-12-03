@@ -141,7 +141,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &34626897
 Transform:
   m_ObjectHideFlags: 0
@@ -1500,7 +1500,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &431855167
 Transform:
   m_ObjectHideFlags: 0
@@ -1916,7 +1916,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &488273747
 Transform:
   m_ObjectHideFlags: 0
@@ -2253,7 +2253,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!212 &507809958
 SpriteRenderer:
   serializedVersion: 2
@@ -20197,7 +20197,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &892687390
 Transform:
   m_ObjectHideFlags: 0
@@ -20777,6 +20777,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NpcMover
   destinos: []
   chanceDeIrParaDestino: 0
+  chanceDeIrParaTaquara: 0.3
   velocidade: 2
   distanciaMaxima: 4
   tempoMinimoAndando: 2
@@ -20970,7 +20971,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &956239703
 Transform:
   m_ObjectHideFlags: 0
@@ -24158,6 +24159,7 @@ MonoBehaviour:
   - {fileID: 1765379893}
   - {fileID: 1309787731}
   chanceDeIrParaDestino: 0
+  chanceDeIrParaTaquara: 0.505
   velocidade: 2
   distanciaMaxima: 4
   tempoMinimoAndando: 2
@@ -24276,7 +24278,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!4 &1275425864
 Transform:
   m_ObjectHideFlags: 0
@@ -24328,7 +24330,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1309787731
 Transform:
   m_ObjectHideFlags: 0
@@ -26124,7 +26126,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1501085665
 Transform:
   m_ObjectHideFlags: 0
@@ -26479,6 +26481,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SeguidorDeAlvoRigidbody2D
   velocidade: 5
+  tempoParadoNaTaquara: 2
 --- !u!50 &1618959893
 Rigidbody2D:
   serializedVersion: 5
@@ -30529,7 +30532,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &1765379893
 Transform:
   m_ObjectHideFlags: 0
@@ -31133,7 +31136,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!4 &2023515458
 Transform:
   m_ObjectHideFlags: 0
