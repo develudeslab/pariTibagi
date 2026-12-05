@@ -1,69 +1,83 @@
 // PlayerAnimation.cs
 using UnityEngine;
 
-// Garante que o GameObject tenha os componentes necess�rios.
+// Garante que o GameObject tenha os componentes necessários.
 [RequireComponent(typeof(Animator))]
 public class PlayerAnimation : MonoBehaviour
 {
     private Animator animator;
 
-    // Hashes para os par�metros da Blend Tree.
     private int moveXHash;
     private int moveYHash;
-    private int IsMovingHash;
+    private int isMovingHash;
     private int aguaHash;
+    private int cortandoHash;
 
-    // Guarda a �ltima dire��o de movimento real para o idle.
-    private Vector2 UltimaDirecao = Vector2.zero;
+    private Vector2 ultimaDirecao = Vector2.zero;
+    private bool estaCortando;
 
-    private void Start()
+    private void Awake()
     {
         animator = GetComponent<Animator>();
 
-        // Converte as strings dos par�metros em IDs inteiros (Hashes) para otimiza��o.
         moveXHash = Animator.StringToHash("MoveX");
         moveYHash = Animator.StringToHash("MoveY");
-        IsMovingHash = Animator.StringToHash("IsMoving");
+        isMovingHash = Animator.StringToHash("IsMoving");
         aguaHash = Animator.StringToHash("agua");
+        cortandoHash = Animator.StringToHash("Cortando");
 
-        // Inicia a dire��o com os valores atuais do Animator, se houver.
-        UltimaDirecao = new Vector2(
+        ultimaDirecao = new Vector2(
             animator.GetFloat(moveXHash),
             animator.GetFloat(moveYHash)
         );
     }
 
-    public void OnTriggerEnter2D(Collider2D collision)
+    private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.CompareTag("Rio"))
         {
             animator.SetBool(aguaHash, true);
         }
+
+        if (CompareTag("Player") && collision.CompareTag("Taquara"))
+        {
+            estaCortando = true;
+            animator.SetBool(cortandoHash, true);
+            animator.SetBool(isMovingHash, false);
+        }
     }
 
-    public void OnTriggerExit2D(Collider2D collision)
+    private void OnTriggerExit2D(Collider2D collision)
     {
         if (collision.CompareTag("Rio"))
         {
             animator.SetBool(aguaHash, false);
         }
+
+        if (CompareTag("Player") && collision.CompareTag("Taquara"))
+        {
+            estaCortando = false;
+            animator.SetBool(cortandoHash, false);
+        }
     }
 
     public void Animacao(Vector2 moveInput)
     {
+        if (estaCortando)
+        {
+            animator.SetBool(isMovingHash, false);
+            return;
+        }
+
         bool estaMovendo = moveInput.sqrMagnitude > 0.01f;
+
         if (estaMovendo)
         {
-            UltimaDirecao = moveInput.normalized;
-            animator.SetFloat(moveXHash, UltimaDirecao.x);
-            animator.SetFloat(moveYHash, UltimaDirecao.y);
+            ultimaDirecao = moveInput.normalized;
         }
-        else
-        {
-            // Mantemos altima direo para o idle.
-            animator.SetFloat(moveXHash, UltimaDirecao.x);
-            animator.SetFloat(moveYHash, UltimaDirecao.y);
-        }
-        animator.SetBool(IsMovingHash, estaMovendo);
+
+        animator.SetFloat(moveXHash, ultimaDirecao.x);
+        animator.SetFloat(moveYHash, ultimaDirecao.y);
+        animator.SetBool(isMovingHash, estaMovendo);
     }
 }

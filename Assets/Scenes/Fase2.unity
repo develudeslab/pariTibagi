@@ -20777,7 +20777,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::NpcMover
   destinos: []
   chanceDeIrParaDestino: 0
-  chanceDeIrParaTaquara: 0.3
+  chanceDeIrParaTaquara: 0
   velocidade: 2
   distanciaMaxima: 4
   tempoMinimoAndando: 2
@@ -24159,7 +24159,7 @@ MonoBehaviour:
   - {fileID: 1765379893}
   - {fileID: 1309787731}
   chanceDeIrParaDestino: 0
-  chanceDeIrParaTaquara: 0.505
+  chanceDeIrParaTaquara: 0
   velocidade: 2
   distanciaMaxima: 4
   tempoMinimoAndando: 2
