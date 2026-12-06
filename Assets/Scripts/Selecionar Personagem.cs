@@ -11,7 +11,7 @@ public class SelecionarPersonagem : MonoBehaviour, IPointerClickHandler
             personagens.SalvarSelecao();
 
         Debug.Log("Objeto Clicado: " + gameObject.name);
-        SceneManager.LoadScene("Fase1");
+        SceneManager.LoadScene("teste cut");
     }
 
     public void ReceberItem(string itemSelecionado)
