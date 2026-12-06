@@ -611,13 +611,13 @@ MonoBehaviour:
   - {fileID: 6450043155076355512, guid: 15a2445d10d78364d955672424d602b4, type: 3}
   - {fileID: 1639749832, guid: 15a2445d10d78364d955672424d602b4, type: 3}
   - {fileID: 989557339, guid: 15a2445d10d78364d955672424d602b4, type: 3}
-  indiceGarota: 1
-  indiceGaroto: 0
+  indicesGarotas: 0100000003000000
+  indicesGarotos: 0000000002000000
   imagemExibida: {fileID: 830252161}
   textoCut: {fileID: 1304951390}
   tempoPorImagem: 10
   duracaoFade: 0
-  proximaCena: 
+  proximaCena: Fase1
 --- !u!114 &1304951390
 MonoBehaviour:
   m_ObjectHideFlags: 0
