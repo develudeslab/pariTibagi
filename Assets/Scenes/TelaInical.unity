@@ -953,8 +953,9 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c2addc5355c546642ab13eec9f9006ac, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::TrocarCena
-  NomeCena: Selecionar
+  NomeCena: CutInicio
   efeito: {fileID: 779413306}
+  Fade: {fileID: 0}
 --- !u!114 &2081152939
 MonoBehaviour:
   m_ObjectHideFlags: 0
