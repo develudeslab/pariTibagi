@@ -35,6 +35,9 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/CutInicio.unity
     guid: 6a831239f05f9c243afe5ce4016b1ba7
+  - enabled: 1
+    path: Assets/Scenes/CutIntroPari.unity
+    guid: 09a3c1545a4c4664ab98396e05c29143
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}
   m_UseUCBPForAssetBundles: 0

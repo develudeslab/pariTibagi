@@ -136,7 +136,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &186207878
 RectTransform:
   m_ObjectHideFlags: 0
@@ -244,7 +244,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.6392157, g: 0.26666668, b: 0.14117648, a: 1}
+  m_Color: {r: 0.20754719, g: 0.07060335, b: 0.0244749, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -519,8 +519,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 3.9975586, y: 92}
+  m_SizeDelta: {x: -271.8282, y: -258.5033}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &830252161
 MonoBehaviour:
@@ -689,7 +689,7 @@ MonoBehaviour:
   - {fileID: 5598283600422896020, guid: 0ff97a76fe201094aa2edcbcf0c78fe7, type: 3}
   - {fileID: -1620803247696563004, guid: f40ab13868da7c344844cce72b80fa20, type: 3}
   - {fileID: -8555073160851301748, guid: 567afe6057c714a4797c9b5245469e51, type: 3}
-  - {fileID: -8555073160851301748, guid: 567afe6057c714a4797c9b5245469e51, type: 3}
+  - {fileID: 4634654931077392006, guid: f11a46a4fcaf3934a9193a833bbef4a5, type: 3}
   - {fileID: -1620803247696563004, guid: f40ab13868da7c344844cce72b80fa20, type: 3}
   indicesGarotas: 0100000003000000
   indicesGarotos: 0000000002000000
@@ -754,8 +754,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0.716, y: 125}
-  m_SizeDelta: {x: 754.2052, y: 131.6271}
+  m_AnchoredPosition: {x: 7.378395, y: 125.869995}
+  m_SizeDelta: {x: 490.3719, y: 133.36}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1676134724
 MonoBehaviour:
@@ -786,8 +786,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4285690527
+  m_fontColor: {r: 0.62352943, g: 0.44705883, b: 0.44705883, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -811,7 +811,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0

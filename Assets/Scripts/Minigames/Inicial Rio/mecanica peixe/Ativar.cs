@@ -19,7 +19,7 @@ public class Ativar : MonoBehaviour
         if (!carregandoProximaFase && Peixe.peixes >= 3)
         {
             carregandoProximaFase = true;
-            SceneManager.LoadScene("Fase2");
+            SceneManager.LoadScene("CutIntroPari");
         }
     }
 
