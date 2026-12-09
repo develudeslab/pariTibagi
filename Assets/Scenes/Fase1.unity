@@ -2695,6 +2695,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SeguidorDeAlvoRigidbody2D
   velocidade: 7
+  tempoParadoNaTaquara: 2
 --- !u!50 &798377067
 Rigidbody2D:
   serializedVersion: 5

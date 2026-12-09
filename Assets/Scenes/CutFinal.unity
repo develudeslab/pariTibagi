@@ -136,7 +136,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &186207878
 RectTransform:
   m_ObjectHideFlags: 0
@@ -244,7 +244,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: UnityEngine.UI::UnityEngine.UI.Image
   m_Material: {fileID: 0}
-  m_Color: {r: 0.6392157, g: 0.26666668, b: 0.14117648, a: 1}
+  m_Color: {r: 0.1981132, g: 0.050617322, b: 0.00093449844, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
@@ -519,8 +519,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 0, y: 91}
+  m_SizeDelta: {x: -292.7979, y: -249.3686}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &830252161
 MonoBehaviour:
@@ -542,7 +542,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 6450043155076355512, guid: 15a2445d10d78364d955672424d602b4, type: 3}
+  m_Sprite: {fileID: -4921973590680635245, guid: 3709b03bc2d424840afbd298baa67bbc, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -680,13 +680,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Assets.Scripts.Gerais.CutScene
   imagensGarota:
-  - {fileID: -1726205043, guid: 15a2445d10d78364d955672424d602b4, type: 3}
-  - {fileID: -111772709, guid: 15a2445d10d78364d955672424d602b4, type: 3}
-  - {fileID: 2074160855, guid: 15a2445d10d78364d955672424d602b4, type: 3}
+  - {fileID: -4921973590680635245, guid: 3709b03bc2d424840afbd298baa67bbc, type: 3}
+  - {fileID: -2058736818, guid: 3709b03bc2d424840afbd298baa67bbc, type: 3}
   imagensGaroto:
-  - {fileID: 6450043155076355512, guid: 15a2445d10d78364d955672424d602b4, type: 3}
-  - {fileID: 1639749832, guid: 15a2445d10d78364d955672424d602b4, type: 3}
-  - {fileID: 989557339, guid: 15a2445d10d78364d955672424d602b4, type: 3}
+  - {fileID: -4921973590680635245, guid: 3709b03bc2d424840afbd298baa67bbc, type: 3}
+  - {fileID: -2058736818, guid: 3709b03bc2d424840afbd298baa67bbc, type: 3}
   indicesGarotas: 0100000003000000
   indicesGarotos: 0000000002000000
   imagemExibida: {fileID: 830252161}
@@ -708,12 +706,9 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::TextoCut
   texto: {fileID: 1676134724}
   textos:
-  - enquanto se prepara para dormir voce ouve sua mae pedir ao seu pai para ir pescar
-    no dia seguinte seu pai nega por conta do dia ocupado que vira
-  - ao acordar bem cedo a voce decide ir ao rio local e tentar pegar peixes para
-    a sua mae
-  - chegando na beirada do rio, voce se enche de expectativas ao ver ele cheio de
-    peixes passando por ali
+  - apos a montagem dessa armadilha os adultos da aldeia se reunem nas margens do
+    rio para cuidarem da situacao
+  - enquanto isso as criancas descansam e comem os peixes que foram pegos pela armadilha
   atrasoEntreLetras: 0.05
 --- !u!1 &1676134722
 GameObject:
@@ -749,8 +744,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0}
   m_AnchorMax: {x: 0.5, y: 0}
-  m_AnchoredPosition: {x: 0.716, y: 125}
-  m_SizeDelta: {x: 754.2052, y: 131.6271}
+  m_AnchoredPosition: {x: -0.0000019073, y: 139}
+  m_SizeDelta: {x: 447.0212, y: 118.7026}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1676134724
 MonoBehaviour:
@@ -781,8 +776,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4285624735
+  m_fontColor: {r: 0.6226415, g: 0.44348523, b: 0.44348523, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -806,7 +801,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -838,7 +833,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: 0, y: 0, z: 0, w: 0}
+  m_margin: {x: 0, y: 0, z: -0.000060994433, w: -34.644775}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
