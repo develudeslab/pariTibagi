@@ -8658,7 +8658,7 @@ MonoBehaviour:
   m_UiScaleMode: 1
   m_ReferencePixelsPerUnit: 100
   m_ScaleFactor: 1
-  m_ReferenceResolution: {x: 800, y: 600}
+  m_ReferenceResolution: {x: 1340, y: 600}
   m_ScreenMatchMode: 0
   m_MatchWidthOrHeight: 1
   m_PhysicalUnit: 3
@@ -11314,6 +11314,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::SeguidorDeAlvoRigidbody2D
   velocidade: 5
+  tempoParadoNaTaquara: 2
 --- !u!70 &1609757896
 CapsuleCollider2D:
   m_ObjectHideFlags: 0
@@ -11494,7 +11495,7 @@ MonoBehaviour:
   - {fileID: 1954632539}
   - {fileID: 805820352}
   - {fileID: 2029808714}
-  NomeCena: MontarPari
+  NomeCena: CutFinal
   TempoAntesDeTrocarCena: 2
 --- !u!114 &1609757902
 MonoBehaviour:

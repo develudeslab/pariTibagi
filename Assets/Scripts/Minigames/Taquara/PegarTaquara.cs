@@ -30,7 +30,7 @@ public class PegarTaquara : MonoBehaviour
         AtualizarUI();
         if (taquara >= 10)
         {
-            SceneManager.LoadScene("Fase3");
+            SceneManager.LoadScene("CurMontagem");
         }
     }
     void AtualizarUI() {
